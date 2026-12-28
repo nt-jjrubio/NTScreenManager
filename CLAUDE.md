@@ -32,7 +32,7 @@ App y CLI usan el mismo Core. Las propiedades comunes de los proyectos están en
 ```
 dotnet build
 dotnet test
-dotnet run --project src/NTScreenManager.Cli
+dotnet run --project src/NTScreenManager.Cli -- status
 dotnet run --project src/NTScreenManager.App
 ```
 
@@ -44,3 +44,5 @@ La compilación debe terminar sin avisos. Una compilación incremental puede ocu
 - **Tests**: xUnit v3 sobre Microsoft Testing Platform, activado en `global.json`. Sin ese archivo, `dotnet test` falla con el SDK de .NET 10.
 - **DPI**: PerMonitorV2 se declara en `app.manifest` porque App es WPF. Por eso se silencia el aviso WFO0003, pensado para WinForms.
 - **WPF y WinForms**: App activa ambos (WinForms solo por `NotifyIcon`), así que nombres como `Application` o `MessageBox` son ambiguos y hay que calificarlos.
+- **Rotación**: `sourceMode` da ancho y alto **antes** de girar. Comprobado con un monitor de 2560 x 1440 a 90°: `sourceMode` sigue en 2560 x 1440 y el escritorio mide 1440 x 2560. Si se intercambian al aplicar, `SetDisplayConfig` falla con el error 31. Para colocar monitores hay que usar el tamaño girado (`MonitorInfo.DesktopSize`).
+- **Volcados**: `status --raw` contiene rutas de dispositivo reales. Para crear fixtures, usar siempre `status --raw --anonymize`.

@@ -132,17 +132,19 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 **Estado:** cumplida. `dotnet build` sin avisos y `dotnet test` en verde (1 test).
 
 ### Fase 1: lectura y prueba de concepto
-- [ ] Definir `IDisplayApi` (consultar, validar, aplicar) e implementarla con CCD.
-- [ ] Leer con `QDC_ALL_PATHS`, filtrar por `targetAvailable` y agrupar por target, porque devuelve muchas combinaciones de source y target para un mismo monitor.
-- [ ] Reintentar si devuelve `ERROR_INSUFFICIENT_BUFFER`: la configuración puede cambiar entre las dos llamadas.
-- [ ] Obtener `monitorFriendlyDeviceName` y `monitorDevicePath`. Si el nombre viene vacío, mostrar uno genérico con el conector.
-- [ ] CLI `status` (texto y `--json`) y `status --raw` para volcar rutas y modos.
-- [ ] Guardar volcados anonimizados como fixtures: un solo monitor activo, varios (no todos) y todos. Añadir fixtures sintéticos con 1, 2 y 6 monitores.
-- [ ] Comprobar en un monitor girado si `sourceMode` da ancho y alto antes o después de girar. Anotar el resultado en `CLAUDE.md`.
-- [ ] **Con permiso del usuario:** prueba manual mínima que pasa de una configuración a otra con distintos monitores activos y vuelve.
-- [ ] Comprobar en esa prueba que Windows conserva la escala de cada monitor.
+- [x] Definir `IDisplayApi` (consultar, validar, aplicar) e implementarla con CCD.
+- [x] Leer con `QDC_ALL_PATHS`, filtrar por `targetAvailable` y agrupar por target, porque devuelve muchas combinaciones de source y target para un mismo monitor.
+- [x] Reintentar si devuelve `ERROR_INSUFFICIENT_BUFFER`: la configuración puede cambiar entre las dos llamadas.
+- [x] Obtener `monitorFriendlyDeviceName` y `monitorDevicePath`. Si el nombre viene vacío, mostrar uno genérico con el conector.
+- [x] CLI `status` (texto y `--json`) y `status --raw` para volcar rutas y modos.
+- [x] Guardar volcados anonimizados como fixtures: un solo monitor activo, varios (no todos) y todos. Añadir fixtures sintéticos con 1, 2 y 6 monitores.
+- [x] Comprobar en un monitor girado si `sourceMode` da ancho y alto antes o después de girar. Anotar el resultado en `CLAUDE.md`.
+- [x] **Con permiso del usuario:** prueba manual mínima que pasa de una configuración a otra con distintos monitores activos y vuelve.
+- [x] Comprobar en esa prueba que Windows conserva la escala de cada monitor.
 
 **Aceptación:** `status` coincide con Configuración de Windows en los tres estados, muestra también los monitores apagados y el cambio de ida y vuelta funciona.
+
+**Estado:** cumplida, con tres monitores en una gráfica Intel. Cambio real de 3 a 2, a 1, a 1 girado y vuelta a 3: configuración final idéntica a la original. `status` se ha contrastado con lo que informan otras API de Windows (GDI). La escala se conserva: el panel integrado mantuvo su 100 %, distinto del recomendado, tras apagarse y volver a encenderse. Los dos externos usan la escala recomendada, así que no se ha probado con una personalizada en ellos.
 
 **Si la prueba falla, parar y revisar el diseño antes de seguir.**
 

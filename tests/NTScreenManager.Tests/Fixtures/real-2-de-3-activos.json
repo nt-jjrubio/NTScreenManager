@@ -1,0 +1,3635 @@
+{
+  "paths": [
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 8388688,
+        "modeIndex": 0,
+        "outputTechnology": "internal",
+        "rotation": "none",
+        "scaling": "identity",
+        "refreshRate": {
+          "numerator": 16028000,
+          "denominator": 267120
+        },
+        "scanLineOrdering": "progressive",
+        "available": true,
+        "statusFlags": 1
+      },
+      "flags": 1
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 8261,
+        "modeIndex": 2,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "identity",
+        "refreshRate": {
+          "numerator": 49775000,
+          "denominator": 414800
+        },
+        "scanLineOrdering": "progressive",
+        "available": true,
+        "statusFlags": 1
+      },
+      "flags": 1
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4145,
+        "modeIndex": 4294967295,
+        "outputTechnology": "hdmi",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4145,
+        "modeIndex": 4294967295,
+        "outputTechnology": "hdmi",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4145,
+        "modeIndex": 4294967295,
+        "outputTechnology": "hdmi",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4145,
+        "modeIndex": 4294967295,
+        "outputTechnology": "hdmi",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 8261,
+        "modeIndex": 2,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 1
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 8261,
+        "modeIndex": 2,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 1
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 8261,
+        "modeIndex": 2,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 1
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 12613,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 12613,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 12613,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 12613,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 16965,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 16965,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 16965,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 16965,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 21317,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 21317,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 21317,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 21317,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 24646,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 24646,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 24646,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 24646,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 28998,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 28998,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 28998,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 28998,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 33350,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 33350,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 33350,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 33350,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 37702,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 37702,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 37702,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 37702,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 41031,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 41031,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 41031,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 41031,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 45383,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 45383,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 45383,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 45383,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 49735,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 49735,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 49735,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 49735,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 54087,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 54087,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 54087,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 54087,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 57416,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 57416,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 57416,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 57416,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 61768,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 61768,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 61768,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 61768,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 66120,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 66120,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 66120,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 66120,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 70472,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 70472,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 70472,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 70472,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1159246,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1159246,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1159246,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1159246,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1163343,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1163343,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1163343,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1163343,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2171004,
+        "modeIndex": 4294967295,
+        "outputTechnology": "hdmi",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2171004,
+        "modeIndex": 4294967295,
+        "outputTechnology": "hdmi",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2171004,
+        "modeIndex": 4294967295,
+        "outputTechnology": "hdmi",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2171004,
+        "modeIndex": 4294967295,
+        "outputTechnology": "hdmi",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4272453,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4272453,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4272453,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4272453,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4276549,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4276549,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4276549,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4276549,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4280646,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4280646,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4280646,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4280646,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4284742,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4284742,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4284742,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4284742,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4288839,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4288839,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4288839,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4288839,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4292935,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4292935,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4292935,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4292935,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4297032,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4297032,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4297032,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4297032,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 0,
+        "modeIndex": 1,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4301128,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4301128,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4301128,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 4301128,
+        "modeIndex": 4294967295,
+        "outputTechnology": "displayPortExternal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": false,
+        "statusFlags": 0
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 1,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 8388688,
+        "modeIndex": 0,
+        "outputTechnology": "internal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 1
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 2,
+        "modeIndex": 3,
+        "statusFlags": 1
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 8388688,
+        "modeIndex": 0,
+        "outputTechnology": "internal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 1
+      },
+      "flags": 0
+    },
+    {
+      "source": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 3,
+        "modeIndex": 4294967295,
+        "statusFlags": 0
+      },
+      "target": {
+        "adapterId": {
+          "low": 4096,
+          "high": 0
+        },
+        "id": 8388688,
+        "modeIndex": 0,
+        "outputTechnology": "internal",
+        "rotation": "none",
+        "scaling": "preferred",
+        "refreshRate": {
+          "numerator": 0,
+          "denominator": 0
+        },
+        "scanLineOrdering": "unspecified",
+        "available": true,
+        "statusFlags": 1
+      },
+      "flags": 0
+    }
+  ],
+  "modes": [
+    {
+      "adapterId": {
+        "low": 4096,
+        "high": 0
+      },
+      "id": 8388688,
+      "source": null,
+      "target": {
+        "pixelRate": 160280000,
+        "hSyncFreq": {
+          "numerator": 16028000,
+          "denominator": 212
+        },
+        "vSyncFreq": {
+          "numerator": 16028000,
+          "denominator": 267120
+        },
+        "activeSize": {
+          "width": 1920,
+          "height": 1200
+        },
+        "totalSize": {
+          "width": 2120,
+          "height": 1260
+        },
+        "videoStandard": 1,
+        "scanLineOrdering": "progressive"
+      }
+    },
+    {
+      "adapterId": {
+        "low": 4096,
+        "high": 0
+      },
+      "id": 0,
+      "source": {
+        "resolution": {
+          "width": 1920,
+          "height": 1200
+        },
+        "pixelFormat": "32bpp",
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "target": null
+    },
+    {
+      "adapterId": {
+        "low": 4096,
+        "high": 0
+      },
+      "id": 8261,
+      "source": null,
+      "target": {
+        "pixelRate": 497750000,
+        "hSyncFreq": {
+          "numerator": 49775000,
+          "denominator": 272
+        },
+        "vSyncFreq": {
+          "numerator": 49775000,
+          "denominator": 414800
+        },
+        "activeSize": {
+          "width": 2560,
+          "height": 1440
+        },
+        "totalSize": {
+          "width": 2720,
+          "height": 1525
+        },
+        "videoStandard": 1,
+        "scanLineOrdering": "progressive"
+      }
+    },
+    {
+      "adapterId": {
+        "low": 4096,
+        "high": 0
+      },
+      "id": 2,
+      "source": {
+        "resolution": {
+          "width": 2560,
+          "height": 1440
+        },
+        "pixelFormat": "32bpp",
+        "position": {
+          "x": -308,
+          "y": -1440
+        }
+      },
+      "target": null
+    }
+  ],
+  "sourceNames": [
+    {
+      "adapterId": {
+        "low": 4096,
+        "high": 0
+      },
+      "id": 0,
+      "gdiDeviceName": "\\\\.\\DISPLAY1"
+    },
+    {
+      "adapterId": {
+        "low": 4096,
+        "high": 0
+      },
+      "id": 2,
+      "gdiDeviceName": "\\\\.\\DISPLAY3"
+    }
+  ],
+  "targetNames": [
+    {
+      "adapterId": {
+        "low": 4096,
+        "high": 0
+      },
+      "id": 8261,
+      "friendlyName": "Monitor 1",
+      "devicePath": "\\\\?\\DISPLAY#TST0001#anonimo-1",
+      "outputTechnology": "displayPortExternal",
+      "connectorInstance": 0
+    },
+    {
+      "adapterId": {
+        "low": 4096,
+        "high": 0
+      },
+      "id": 41031,
+      "friendlyName": "Monitor 2",
+      "devicePath": "\\\\?\\DISPLAY#TST0002#anonimo-2",
+      "outputTechnology": "displayPortExternal",
+      "connectorInstance": 8
+    },
+    {
+      "adapterId": {
+        "low": 4096,
+        "high": 0
+      },
+      "id": 8388688,
+      "friendlyName": "",
+      "devicePath": "\\\\?\\DISPLAY#TST0003#anonimo-3",
+      "outputTechnology": "internal",
+      "connectorInstance": 0
+    }
+  ]
+}
