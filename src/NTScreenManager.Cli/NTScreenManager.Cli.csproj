@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>ntscreenmanager-cli</AssemblyName>
+    <RootNamespace>NTScreenManager.Cli</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NTScreenManager.Core\NTScreenManager.Core.csproj" />
+  </ItemGroup>
+
+</Project>

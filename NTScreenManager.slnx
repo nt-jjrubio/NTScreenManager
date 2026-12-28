@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NTScreenManager.App/NTScreenManager.App.csproj" />
+    <Project Path="src/NTScreenManager.Cli/NTScreenManager.Cli.csproj" />
+    <Project Path="src/NTScreenManager.Core/NTScreenManager.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NTScreenManager.Tests/NTScreenManager.Tests.csproj" />
+  </Folder>
+</Solution>

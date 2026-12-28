@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>ntscreenmanager</AssemblyName>
+    <RootNamespace>NTScreenManager.App</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <!-- Solo para NotifyIcon, el icono de la bandeja. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- WFO0003 pide configurar el DPI con la API de WinForms. Esta aplicación es WPF y lo toma del manifiesto. -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NTScreenManager.Core\NTScreenManager.Core.csproj" />
+  </ItemGroup>
+
+</Project>
