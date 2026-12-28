@@ -218,7 +218,7 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 **Estado:** en comprobación. Se generan los dos archivos únicos y la CLI funciona sin usar el .NET instalado. Falta usar la aplicación de bandeja publicada y probar los dos en un Windows sin .NET.
 
 ### Fase 8: CI/CD y releases
-- [ ] Versión en un único sitio (`Directory.Build.props`).
+- [x] Versión en un único sitio (`Directory.Build.props`). Primera: 0.1.0.
 - [ ] GitHub Actions en `windows-latest`: compilar y ejecutar tests. Publicar releases solo de forma manual.
 - [ ] Opcional: firmar los ejecutables de cada release con un certificado de una entidad reconocida (SignPath Foundation, Azure Artifact Signing o uno comercial). Uno autofirmado no sirve para Smart App Control. Si se firma, actualizar el aviso del README.
 
