@@ -72,23 +72,13 @@ internal sealed class TrayController : IDisposable
     private Forms.ContextMenuStrip CreateMenu()
     {
         var menu = new Forms.ContextMenuStrip();
-        menu.Items.Add("Guardar perfil…", null, (_, _) => ShowDialog(CreateSaveDialog));
+        menu.Items.Add("Guardar perfil…", null, (_, _) => ShowDialog(() => NameDialog.ForNewProfile(_profiles, _switcher)));
         menu.Items.Add("Gestionar perfiles…", null, (_, _) => ShowDialog(() => new ProfilesWindow(_profiles, _switcher)));
         menu.Items.Add("Opciones…", null, (_, _) => ShowDialog(() => new OptionsWindow(_settings)));
         menu.Items.Add(new Forms.ToolStripSeparator());
         menu.Items.Add("Salir", null, async (_, _) => await ExitAsync());
         return menu;
     }
-
-    private NameDialog CreateSaveDialog() => new(
-        "Guardar perfil",
-        "Guarda la configuración actual de las pantallas con este nombre:",
-        "",
-        name =>
-        {
-            var monitors = _switcher.CaptureCurrent();
-            _profiles.Update(profiles => profiles.Add(name, monitors));
-        });
 
     /// <summary>Abre una ventana o, si ya hay una abierta, la trae delante.</summary>
     private void ShowDialog(Func<Window> create)

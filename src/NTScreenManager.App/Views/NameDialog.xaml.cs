@@ -1,4 +1,5 @@
 using System.Windows;
+using NTScreenManager.Core.Profiles;
 
 namespace NTScreenManager.App.Views;
 
@@ -21,6 +22,20 @@ public partial class NameDialog : Window
             NameBox.SelectAll();
         };
     }
+
+    /// <summary>Guarda la configuración actual de las pantallas como un perfil nuevo.</summary>
+    /// <param name="created">Recibe el id del perfil, fuera del hilo de la interfaz.</param>
+    public static NameDialog ForNewProfile(ProfileStore store, DisplaySwitcher switcher, Action<Guid>? created = null) => new(
+        "Guardar perfil",
+        "Guarda la configuración actual de las pantallas con este nombre:",
+        "",
+        name =>
+        {
+            var monitors = switcher.CaptureCurrent();
+            var id = Guid.Empty;
+            store.Update(profiles => id = profiles.Add(name, monitors).Id);
+            created?.Invoke(id);
+        });
 
     private async void OnAccept(object sender, RoutedEventArgs e)
     {

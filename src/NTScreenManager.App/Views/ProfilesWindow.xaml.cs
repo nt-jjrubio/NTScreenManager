@@ -70,6 +70,20 @@ public partial class ProfilesWindow : Window
         });
     }
 
+    private async void OnNew(object sender, RoutedEventArgs e)
+    {
+        Guid? created = null;
+        var dialog = NameDialog.ForNewProfile(_store, _switcher, id => created = id);
+        dialog.Owner = this;
+        dialog.WindowStartupLocation = WindowStartupLocation.CenterOwner;
+        dialog.ShowDialog();
+
+        if (created is not null)
+        {
+            await RunAsync(_store.Load, created);
+        }
+    }
+
     private void OnRename(object sender, RoutedEventArgs e)
     {
         if (Selected is { } item)
