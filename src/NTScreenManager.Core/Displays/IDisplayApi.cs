@@ -18,6 +18,12 @@ public interface IDisplayApi
     /// <exception cref="DisplayApiException">Windows la rechaza.</exception>
     void Apply(DisplayConfiguration configuration, bool allowChanges);
 
+    /// <summary>
+    /// Guarda en la base de datos de Windows la configuración que ya está activa, para que la mantenga al reiniciar.
+    /// </summary>
+    /// <exception cref="DisplayApiException">Windows la rechaza.</exception>
+    void SaveToWindows(DisplayConfiguration active);
+
     /// <summary>Comprueba si Windows puede extender el escritorio a todos los monitores, sin cambiar nada.</summary>
     /// <exception cref="DisplayApiException">Windows no puede.</exception>
     void ValidateExtend();

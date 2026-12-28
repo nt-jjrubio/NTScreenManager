@@ -31,8 +31,8 @@ internal static class ProfileCommands
 
     public static int Save(AppData data, string name, bool overwrite)
     {
-        data.RememberLayout();
-        var monitors = ProfileCapture.FromSnapshot(data.Api.Query());
+        data.Switcher.RememberLayout();
+        var monitors = data.Switcher.CaptureCurrent();
         data.Profiles.Update(profiles =>
         {
             if (overwrite && profiles.FindByName(name) is { } existing)

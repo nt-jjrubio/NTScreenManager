@@ -1,0 +1,22 @@
+<Window x:Class="NTScreenManager.App.Views.ConfirmationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="NTScreenManager" Width="440" SizeToContent="Height"
+        ResizeMode="NoResize" Topmost="True" WindowStartupLocation="Manual"
+        Background="{DynamicResource SolidBackgroundFillColorBaseBrush}">
+    <StackPanel Margin="20">
+        <TextBlock Text="¿Conservar esta configuración de pantalla?" FontSize="18" FontWeight="SemiBold" TextWrapping="Wrap" />
+        <TextBlock x:Name="ChosenByWindowsText" Margin="0,12,0,0" TextWrapping="Wrap" Visibility="Collapsed"
+                   Text="No había ninguna disposición guardada, así que la ha elegido Windows." />
+        <StackPanel x:Name="DifferencesPanel" Margin="0,12,0,0" Visibility="Collapsed">
+            <TextBlock Text="Windows no ha podido aplicar exactamente lo pedido:" TextWrapping="Wrap" />
+            <TextBlock x:Name="DifferencesText" Margin="0,4,0,0" TextWrapping="Wrap"
+                       Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+        </StackPanel>
+        <TextBlock x:Name="CountdownText" Margin="0,12,0,0" TextWrapping="Wrap" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+            <Button Content="_Conservar" MinWidth="110" Click="OnAccept" />
+            <Button x:Name="RevertButton" Content="_Revertir" MinWidth="110" Margin="8,0,0,0" IsCancel="True" Click="OnRevert" />
+        </StackPanel>
+    </StackPanel>
+</Window>

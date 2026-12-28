@@ -57,6 +57,18 @@ internal sealed class FakeDisplayApi(DisplaySnapshot snapshot) : IDisplayApi
     /// <summary>Resultado de extender con la disposición que elige Windows.</summary>
     public Func<DisplaySnapshot, DisplaySnapshot> Extend { get; set; } = s => s;
 
+    /// <summary>Si es distinto de 0, guardar en Windows falla.</summary>
+    public int SaveError { get; set; }
+
+    public void SaveToWindows(DisplayConfiguration active)
+    {
+        Calls.Add("guardar en Windows");
+        if (SaveError != 0)
+        {
+            throw new DisplayApiException("SetDisplayConfig", SaveError);
+        }
+    }
+
     public void ValidateExtend() => Calls.Add("validar extender");
 
     public void ApplyExtend()

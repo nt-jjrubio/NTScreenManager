@@ -43,6 +43,12 @@ public sealed class CcdDisplayApi : IDisplayApi
     public void Apply(DisplayConfiguration configuration, bool allowChanges) =>
         Set(configuration, SET_DISPLAY_CONFIG_FLAGS.SDC_APPLY, allowChanges);
 
+    // SDC_SAVE_TO_DATABASE exige SDC_APPLY. Al ser la configuración activa, Windows no cambia de modo.
+    public void SaveToWindows(DisplayConfiguration active) => Set(
+        active,
+        SET_DISPLAY_CONFIG_FLAGS.SDC_APPLY | SET_DISPLAY_CONFIG_FLAGS.SDC_SAVE_TO_DATABASE,
+        allowChanges: false);
+
     public void ValidateExtend() =>
         SetTopology(SET_DISPLAY_CONFIG_FLAGS.SDC_VALIDATE | SET_DISPLAY_CONFIG_FLAGS.SDC_TOPOLOGY_EXTEND);
 

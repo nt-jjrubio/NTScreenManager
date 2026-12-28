@@ -13,72 +13,48 @@ internal static class ApplyCommand
         var profile = data.Profiles.Load().FindByName(name)
             ?? throw new ProfileException($"No existe ningún perfil llamado «{name}».");
 
-        return Run(
-            data,
-            $"Perfil «{profile.Name}»",
-            applier => applier.Prepare(profile.Monitors),
-            dryRun,
-            () => data.Profiles.Update(profiles => profiles.Confirm(profile.Id, profile.Monitors)));
+        return Run(data, $"Perfil «{profile.Name}»", new DisplayTarget.Profile(profile.Id), dryRun);
     }
 
     public static int Extend(AppData data, bool dryRun) =>
-        Run(data, "Extender", applier => applier.PrepareExtend(data.Layouts.Load()), dryRun, () => { });
+        Run(data, "Extender", new DisplayTarget.Extend(), dryRun);
 
     public static int Single(AppData data, string monitorName, bool dryRun)
     {
         var monitor = FindMonitor(MonitorInfo.FromSnapshot(data.Api.Query()), monitorName);
 
-        return Run(
-            data,
-            $"Solo {monitor.Name}",
-            applier => applier.PrepareSingle(monitor.DevicePath, data.Layouts.Load(), data.Profiles.Load()),
-            dryRun,
-            () => { });
+        return Run(data, $"Solo {monitor.Name}", new DisplayTarget.Single(monitor.DevicePath), dryRun);
     }
 
-    private static int Run(
-        AppData data, string option, Func<ProfileApplier, PreparedChange> prepare, bool dryRun, Action onConfirmed)
+    private static int Run(AppData data, string option, DisplayTarget target, bool dryRun)
     {
-        // Antes de cambiar nada, para que «Extender» pueda volver a la disposición actual.
-        if (!dryRun)
-        {
-            data.RememberLayout();
-        }
-
-        var applier = new ProfileApplier(data.Api);
-        var change = prepare(applier);
-
-        if (change.AlreadyActive)
-        {
-            Console.WriteLine($"{option}: ya está activo.");
-            return 0;
-        }
-
-        if (change.Expected is null)
-        {
-            Console.WriteLine("No hay ninguna disposición guardada: la elegirá Windows.");
-        }
-        else if (change.AllowChanges)
-        {
-            Console.WriteLine("Aviso: Windows no admite la configuración exacta y ajustará algún valor.");
-        }
-
         if (dryRun)
         {
-            Console.WriteLine($"{option}: Windows lo acepta. No se ha cambiado nada.");
+            var change = data.Switcher.Prepare(target);
+            Console.WriteLine(change switch
+            {
+                { AlreadyActive: true } => $"{option}: ya está activo.",
+                { Expected: null } => $"{option}: Windows lo acepta y elegirá la disposición, porque no hay ninguna guardada.",
+                { AllowChanges: true } => $"{option}: Windows lo acepta, pero ajustará algún valor.",
+                _ => $"{option}: Windows lo acepta.",
+            });
             return 0;
         }
 
-        if (!ApplyAndConfirm(applier, change))
+        switch (SwitchAndConfirm(data.Switcher, target))
         {
-            Console.WriteLine("Sin confirmar: se ha vuelto a la configuración anterior.");
-            return 1;
-        }
+            case SwitchResult.AlreadyActive:
+                Console.WriteLine($"{option}: ya está activo.");
+                return 0;
 
-        onConfirmed();
-        data.RememberLayout();
-        Console.WriteLine($"{option}: aplicado.");
-        return 0;
+            case SwitchResult.Applied:
+                Console.WriteLine($"{option}: aplicado.");
+                return 0;
+
+            default:
+                Console.WriteLine("Sin confirmar: se ha vuelto a la configuración anterior.");
+                return 1;
+        }
     }
 
     /// <summary>Busca por nombre exacto o ruta y, si no hay, por una parte del nombre.</summary>
@@ -102,7 +78,7 @@ internal static class ApplyCommand
         };
     }
 
-    private static bool ApplyAndConfirm(ProfileApplier applier, PreparedChange change)
+    private static SwitchResult SwitchAndConfirm(DisplaySwitcher switcher, DisplayTarget target)
     {
         using var interrupted = new CancellationTokenSource();
         using var finished = new ManualResetEventSlim();
@@ -120,7 +96,7 @@ internal static class ApplyCommand
         using var close = PosixSignalRegistration.Create(PosixSignal.SIGHUP, Interrupt);
         try
         {
-            return applier.Apply(change, differences => Confirm(differences, interrupted.Token));
+            return switcher.Switch(target, alwaysConfirm: true, request => Confirm(request, interrupted.Token));
         }
         finally
         {
@@ -128,12 +104,17 @@ internal static class ApplyCommand
         }
     }
 
-    private static bool Confirm(IReadOnlyList<string> differences, CancellationToken interrupted)
+    private static bool Confirm(ConfirmationRequest request, CancellationToken interrupted)
     {
-        if (differences.Count > 0)
+        if (request.ChosenByWindows)
+        {
+            Console.WriteLine("No había ninguna disposición guardada: la ha elegido Windows.");
+        }
+
+        if (request.Differences.Count > 0)
         {
             Console.WriteLine("Diferencias con lo pedido:");
-            foreach (var difference in differences)
+            foreach (var difference in request.Differences)
             {
                 Console.WriteLine($"  {difference}");
             }

@@ -1,0 +1,6 @@
+DWM_WINDOW_CORNER_PREFERENCE
+DwmSetWindowAttribute
+GetMonitorInfo
+GetWindowRect
+MonitorFromPoint
+SetWindowPos

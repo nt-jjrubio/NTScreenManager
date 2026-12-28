@@ -36,7 +36,7 @@ internal static class StatusCommand
 
     private static Status Read(AppData data)
     {
-        data.RememberLayout();
+        data.Switcher.RememberLayout();
         var snapshot = data.Api.Query();
         return new Status(
             DisplayState.Detect(snapshot, data.Layouts.Load(), data.Profiles.Load()), MonitorInfo.FromSnapshot(snapshot));

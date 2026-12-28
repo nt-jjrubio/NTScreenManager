@@ -186,18 +186,20 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 **Estado:** cumplida. 121 tests en verde. Con tres monitores reales: solo cada uno de ellos, extender con la disposición guardada y con la que elige Windows, y solo un monitor con el modo que elige Windows, con vuelta exacta a la configuración inicial. El caso de una gráfica que no admite todas las pantallas a la vez está cubierto solo con tests, porque esta las admite.
 
 ### Fase 5: aplicación de bandeja
-- [ ] Instancia única con `Mutex`. Sin ventana principal al arrancar.
-- [ ] Clic izquierdo: ventana emergente junto a la bandeja con los perfiles arriba, después "Extender" y "Solo \<monitor\>". Marcar la opción activa. Lista con desplazamiento si hay muchos perfiles, y un texto que invite a crear el primero si no hay ninguno.
-- [ ] Clic derecho: menú con guardar perfil, gestionar perfiles, opciones y salir.
-- [ ] Perfiles con monitores ausentes: desactivados, indicando cuál falta.
-- [ ] Refrescar al recibir `SystemEvents.DisplaySettingsChanged` y cancelar la suscripción al salir. No consultar periódicamente.
-- [ ] Llamadas a la API fuera del hilo de interfaz y bloqueo de cambios simultáneos.
-- [ ] Confirmación de 15 segundos en una pantalla activa del nuevo perfil. Si no se confirma, revertir.
-- [ ] **Pedirla solo la primera vez que se usa cada perfil**, o si se ha sobrescrito, para que después sea de verdad un solo clic. Opción para pedirla siempre.
-- [ ] Al confirmar, guardar en la base de datos de Windows con `SDC_SAVE_TO_DATABASE`. Comprobar que no provoca un segundo parpadeo.
-- [ ] Tema claro y oscuro según el sistema.
+- [x] Instancia única con `Mutex`. Sin ventana principal al arrancar.
+- [x] Clic izquierdo: ventana emergente junto a la bandeja con los perfiles arriba, después "Extender" y "Solo \<monitor\>". Marcar la opción activa. Lista con desplazamiento si hay muchos perfiles, y un texto que invite a crear el primero si no hay ninguno.
+- [x] Clic derecho: menú con guardar perfil, gestionar perfiles, opciones y salir.
+- [x] Perfiles con monitores ausentes: desactivados, indicando cuál falta.
+- [x] Refrescar al recibir `SystemEvents.DisplaySettingsChanged` y cancelar la suscripción al salir. No consultar periódicamente.
+- [x] Llamadas a la API fuera del hilo de interfaz y bloqueo de cambios simultáneos.
+- [x] Confirmación de 15 segundos en una pantalla activa del nuevo perfil. Si no se confirma, revertir.
+- [x] **Pedirla solo la primera vez que se usa cada perfil**, o si se ha sobrescrito, para que después sea de verdad un solo clic. Opción para pedirla siempre.
+- [x] Al confirmar, guardar en la base de datos de Windows con `SDC_SAVE_TO_DATABASE`. Comprobar que no provoca un segundo parpadeo.
+- [x] Tema claro y oscuro según el sistema.
 
 **Aceptación:** cambiar a cualquier perfil cuesta un clic para abrir y otro para elegir, y la reversión funciona sin tocar nada.
+
+**Estado:** cumplida. 131 tests en verde. Probado con tres monitores reales manejando la aplicación con un guion: pregunta solo la primera vez, revierte sola a los 15 segundos y también al salir sin confirmar. Guardar en Windows al confirmar no genera otro aviso de cambio de pantalla (`WM_DISPLAYCHANGE`), así que no hay segundo cambio de modo. Sin probar: que el cambio guardado se mantiene al reiniciar y el paso de tema claro a oscuro con la aplicación abierta.
 
 ### Fase 6: opciones
 - [ ] Inicio automático con `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, desactivado por defecto.

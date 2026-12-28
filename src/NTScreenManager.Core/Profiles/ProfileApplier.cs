@@ -121,6 +121,10 @@ public sealed class ProfileApplier(IDisplayApi api)
         return confirmed;
     }
 
+    /// <summary>Hace que Windows mantenga la configuración activa al reiniciar.</summary>
+    /// <exception cref="DisplayApiException">Windows no la guarda. La configuración sigue activa.</exception>
+    public void SaveCurrentToWindows() => api.SaveToWindows(DisplayConfiguration.FromActivePaths(api.Query()));
+
     private PreparedChange Prepare(
         IReadOnlyList<ProfileMonitor> monitors, DisplaySnapshot snapshot, IReadOnlyList<string> requiredMonitors)
     {

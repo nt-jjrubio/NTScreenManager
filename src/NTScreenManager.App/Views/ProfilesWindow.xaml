@@ -1,0 +1,43 @@
+<Window x:Class="NTScreenManager.App.Views.ProfilesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gestionar perfiles" Width="560" Height="420" MinWidth="460" MinHeight="360"
+        WindowStartupLocation="CenterScreen"
+        Background="{DynamicResource SolidBackgroundFillColorBaseBrush}">
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+            <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+        <ListBox x:Name="ProfileList" AutomationProperties.Name="Perfiles" SelectionChanged="OnSelectionChanged"
+                 ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Margin="0,2">
+                        <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" />
+                        <TextBlock Text="{Binding Description}" FontSize="12" TextTrimming="CharacterEllipsis"
+                                   Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+        <TextBlock x:Name="EmptyText" Text="No hay perfiles guardados." HorizontalAlignment="Center" VerticalAlignment="Center"
+                   Foreground="{DynamicResource TextFillColorSecondaryBrush}" Visibility="Collapsed" />
+        <StackPanel x:Name="Buttons" Grid.Column="1" Margin="16,0,0,0" IsEnabled="False">
+            <StackPanel.Resources>
+                <Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                    <Setter Property="HorizontalAlignment" Value="Stretch" />
+                    <Setter Property="Margin" Value="0,0,0,8" />
+                    <Setter Property="MinWidth" Value="130" />
+                </Style>
+            </StackPanel.Resources>
+            <Button x:Name="UpButton" Content="_Subir" Click="OnMoveUp" />
+            <Button x:Name="DownButton" Content="_Bajar" Click="OnMoveDown" />
+            <Button Content="_Renombrar…" Click="OnRename" />
+            <Button Content="_Duplicar" Click="OnDuplicate" />
+            <Button Content="S_obrescribir…" Click="OnOverwrite"
+                    ToolTip="Cambia el perfil por la configuración actual de las pantallas" />
+            <Button Content="_Eliminar…" Click="OnDelete" />
+        </StackPanel>
+    </Grid>
+</Window>

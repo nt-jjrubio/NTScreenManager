@@ -49,12 +49,15 @@ La compilación debe terminar sin avisos. Una compilación incremental puede ocu
 - **Perfiles**: `resolution` guarda la resolución de antes de girar, como `sourceMode`. Para mostrarla, usar `PixelSize.Rotated`.
 - **Almacén**: modificar siempre con `ProfileStore.Update`, que lee, cambia y guarda bajo un bloqueo entre procesos. App y CLI comparten el archivo, así que no hay que guardar una lista cargada antes. Un archivo de una versión posterior no se toca.
 - **Tests**: `AllFixtures` reúne todos los volcados, reales y sintéticos. Los tests del almacén usan carpetas temporales, nunca `%APPDATA%`.
-- **Aplicar**: usar siempre `ProfileApplier` (`Prepare` y `Apply`), nunca `IDisplayApi.Apply` directamente. Revierte si no se confirma, si falla la lectura posterior o si hay una excepción. Si tampoco puede revertir, recurre a la configuración guardada por Windows.
-- **Persistencia**: los cambios no se guardan en la base de datos de Windows (llega en la fase 5), así que al reiniciar vuelve la configuración que Windows tenía guardada.
+- **Aplicar**: App y CLI usan siempre `DisplaySwitcher.Switch`, nunca `IDisplayApi.Apply`. Bloquea los cambios simultáneos, también entre procesos, y decide si hay que preguntar. Por debajo está `ProfileApplier`, que revierte si no se confirma, si falla la lectura posterior o si hay una excepción. Si tampoco puede revertir, recurre a la configuración guardada por Windows.
+- **Persistencia**: tras confirmar, `DisplaySwitcher` guarda la configuración en la base de datos de Windows (`SDC_SAVE_TO_DATABASE`). Antes de confirmar no, así que al reiniciar se recupera la anterior.
 - **Nombres `\\.\DISPLAYn`**: dependen del source asignado y pueden intercambiarse entre monitores al cambiar de perfil. No usarlos para identificar un monitor.
 - **`apply` sin teclado**: la confirmación lee la entrada estándar. Si está vacía o cerrada, se revierte al momento.
-- **Disposiciones**: `layouts.json` guarda la última disposición con todos los monitores activos, una por combinación conectada, igual que la aplicación original. Llamar a `LayoutStore.RememberCurrent` antes de cada cambio y después de confirmarlo, nunca con un cambio pendiente de confirmar.
+- **Disposiciones**: `layouts.json` guarda la última disposición con todos los monitores activos, una por combinación conectada, igual que la aplicación original. Se guarda con `DisplaySwitcher.RememberLayout`, que no hace nada si hay un cambio pendiente de confirmar.
 - **«Extender»**: es la última disposición con todos los monitores activos, aunque venga de aplicar un perfil. Con `SDC_TOPOLOGY_EXTEND`, Windows puede dejar un monitor apagado sin dar error: `ProfileApplier` lo detecta y revierte.
 - **«Solo un monitor»**: el orden de búsqueda del modo está en `SingleMonitor.Resolve`. Si no se conoce ninguno, se entrega la ruta sin modos y con `SDC_ALLOW_CHANGES`.
 - **Estado actual**: usar `DisplayState.Detect`. Una opción está activa si elegirla no cambiaría nada.
 - **Archivos JSON nuevos**: usar `VersionedJsonFile`, que ya resuelve la escritura atómica, la versión, los archivos dañados y el bloqueo.
+- **Interfaz**: `TrayController` lleva el icono y lanza los cambios fuera del hilo de la interfaz. Las ventanas están en `src/NTScreenManager.App/Views` (no `Windows`, que choca con `Windows.Win32`).
+- **Temas**: `ThemeMode="System"` en `App.xaml` para WPF y `SetColorMode` para el menú de WinForms. Usar los pinceles de Fluent con `DynamicResource`, no colores fijos.
+- **Posición de ventanas**: usar `WindowPlacement`, que trabaja en píxeles físicos. `Left` y `Top` de WPF fallan con monitores de distinta escala.

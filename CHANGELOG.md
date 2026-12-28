@@ -14,3 +14,6 @@
 - Mensajes claros cuando falta un monitor, la gráfica no admite la configuración o la sesión es de escritorio remoto.
 - «Extender» y «Solo un monitor», con la última disposición conocida, y sus comandos `extend` y `single` en la CLI.
 - `status` indica si la configuración actual es un perfil, extendida, de un solo monitor o personalizada.
+- Aplicación de bandeja: ventana con los perfiles, «Extender» y «Solo un monitor», menú para guardar y gestionar perfiles, opciones y tema claro u oscuro según el sistema.
+- La confirmación de 15 segundos solo se pide la primera vez que se usa cada perfil. Hay una opción para pedirla siempre.
+- Los cambios confirmados se guardan en Windows y se mantienen al reiniciar.
