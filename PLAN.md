@@ -173,7 +173,7 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 
 **Aceptación:** tests en verde y, con permiso del usuario, cinco cambios seguidos entre al menos tres perfiles distintos sin diferencias. Repetir tras reiniciar el PC.
 
-**Estado:** 100 tests en verde y, con tres monitores reales, cinco cambios seguidos entre cuatro perfiles sin diferencias y reversión correcta sin confirmar. **Pendiente: repetir los cambios tras reiniciar el PC.**
+**Estado:** cumplida. 100 tests en verde y, con tres monitores reales, cinco cambios seguidos entre cuatro perfiles sin diferencias, repetidos tras reiniciar el PC con el `adapterId` cambiado. La reversión sin confirmar también funciona.
 
 ### Fase 4: Extender y Solo un monitor
 - [ ] Guardar automáticamente la disposición cuando todos los monitores conectados estén activos, una por combinación de monitores.
