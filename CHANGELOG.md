@@ -19,4 +19,5 @@
 - Botón «Nuevo perfil…» en la ventana «Gestionar perfiles».
 - Opción «Iniciar con Windows», desactivada por defecto.
 - Registro de errores en `%LOCALAPPDATA%\NTScreenManager\logs`, con un máximo de 1 MB.
+- Ejecutables únicos para Windows x64 que incluyen .NET, con instrucciones para generarlos e instalarlos.
 - Los cambios confirmados se guardan en Windows y se mantienen al reiniciar.

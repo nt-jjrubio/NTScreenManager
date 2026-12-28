@@ -209,14 +209,20 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 
 **Estado:** cumplida, a falta de cerrar sesión y volver a entrar. 142 tests en verde. Con la aplicación real, activar la opción crea la entrada, el comando de esa entrada muestra el icono sin abrir ventanas y desactivarla la elimina sin tocar las demás.
 
-### Fase 7: empaquetado
-- [ ] `dotnet publish` para `win-x64`: archivo único autocontenido, `ntscreenmanager.exe` (`AssemblyName` de App). La CLI es `ntscreenmanager-cli.exe`. No activar *trimming*, WPF no lo admite.
-- [ ] Versión en un único sitio (`Directory.Build.props`).
-- [ ] README con instalación, uso, cómo fijar el icono (Windows 11 puede ocultarlo en el desplegable de la bandeja), límites y aviso de SmartScreen por no ir firmado.
-- [ ] GitHub Actions en `windows-latest`: compilar y ejecutar tests. Publicar releases solo de forma manual.
-- [ ] Opcional: firmar los ejecutables de cada release con un certificado de una entidad reconocida (SignPath Foundation, Azure Artifact Signing o uno comercial). Uno autofirmado no sirve para Smart App Control. Si no se firma, indicar en el README que los equipos con Smart App Control activado pueden bloquear la aplicación.
+### Fase 7: ejecutable para copiar a mano
+- [x] `dotnet publish` para `win-x64`: archivo único autocontenido, `ntscreenmanager.exe` (`AssemblyName` de App). La CLI es `ntscreenmanager-cli.exe`. No activar *trimming*, WPF no lo admite.
+- [x] README con el comando para generarlo, instalación copiando el archivo, uso, cómo fijar el icono (Windows 11 puede ocultarlo en el desplegable de la bandeja), límites y aviso de que, al no ir firmado, SmartScreen puede avisar y Smart App Control puede bloquearlo.
 
-**Aceptación:** el `.exe` funciona en un Windows sin .NET instalado y sin permisos de administrador.
+**Aceptación:** los dos `.exe`, copiados a mano, funcionan en un Windows sin .NET instalado y sin permisos de administrador.
+
+**Estado:** en comprobación. Se generan los dos archivos únicos y la CLI funciona sin usar el .NET instalado. Falta usar la aplicación de bandeja publicada y probar los dos en un Windows sin .NET.
+
+### Fase 8: CI/CD y releases
+- [ ] Versión en un único sitio (`Directory.Build.props`).
+- [ ] GitHub Actions en `windows-latest`: compilar y ejecutar tests. Publicar releases solo de forma manual.
+- [ ] Opcional: firmar los ejecutables de cada release con un certificado de una entidad reconocida (SignPath Foundation, Azure Artifact Signing o uno comercial). Uno autofirmado no sirve para Smart App Control. Si se firma, actualizar el aviso del README.
+
+**Aceptación:** cada push compila y pasa los tests en GitHub. Una release lanzada a mano incluye los dos ejecutables con su versión.
 
 ---
 
@@ -238,5 +244,5 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 | Cambia `devicePath` al mover cables o actualizar el controlador | Avisar del monitor ausente y permitir sobrescribir el perfil |
 | El controlador rechaza el modo exacto | Reintento con `SDC_ALLOW_CHANGES` y aviso |
 | Usuario sin imagen | Validación previa y reversión a los 15 segundos. Opción para pedir confirmación siempre |
-| Smart App Control bloquea los ejecutables sin firmar y no admite excepciones por aplicación | En desarrollo, el usuario decide si lo desactiva en su equipo. En las releases, firma opcional (fase 7) o aviso en el README |
+| Smart App Control bloquea los ejecutables sin firmar y no admite excepciones por aplicación | En desarrollo, el usuario decide si lo desactiva en su equipo. En las releases, firma opcional (fase 8) o aviso en el README |
 | Las ventanas se recolocan al cambiar | Lo gestiona Windows. Fuera de la v1 |

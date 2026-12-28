@@ -7,4 +7,20 @@
     <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
   </PropertyGroup>
 
+  <!-- Solo afecta a `dotnet publish`: un único .exe que incluye .NET y no necesita nada más al lado. -->
+  <PropertyGroup>
+    <PublishSelfContained>true</PublishSelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <SatelliteResourceLanguages>es</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <!-- Los símbolos van dentro del .exe, para que el registro de errores indique archivo y línea. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>embedded</DebugType>
+    <!-- Sin esto, los símbolos contienen la ruta de la carpeta de quien compila. -->
+    <PathMap>$(MSBuildThisFileDirectory)=/ntscreenmanager/</PathMap>
+  </PropertyGroup>
+
 </Project>

@@ -34,6 +34,8 @@ dotnet build
 dotnet test
 dotnet run --project src/NTScreenManager.Cli -- status
 dotnet run --project src/NTScreenManager.App
+dotnet publish src/NTScreenManager.App -r win-x64 -o publish
+dotnet publish src/NTScreenManager.Cli -r win-x64 -o publish
 ```
 
 La compilación debe terminar sin avisos. Una compilación incremental puede ocultarlos: para comprobarlo, usar `dotnet build --no-incremental`.
@@ -61,5 +63,6 @@ La compilación debe terminar sin avisos. Una compilación incremental puede ocu
 - **Interfaz**: `TrayController` lleva el icono y lanza los cambios fuera del hilo de la interfaz. Las ventanas están en `src/NTScreenManager.App/Views` (no `Windows`, que choca con `Windows.Win32`).
 - **Inicio automático**: `AutoStart` guarda la ruta del ejecutable en ejecución. También tiene en cuenta si el usuario lo ha desactivado en el Administrador de tareas (`StartupApproved`). Los tests usan una clave propia de HKCU, nunca la de Windows.
 - **Errores**: en App, mostrarlos con `Messages.ShowError(ex)`, que además los anota en `App.Log`. Los errores de validación de un nombre no se anotan.
+- **Publicación**: las propiedades del archivo único están en `Directory.Build.props`. `IncludeNativeLibrariesForSelfExtract` es necesario para que las DLL nativas de WPF vayan dentro. `PathMap` evita que los símbolos incluyan la ruta de quien compila.
 - **Temas**: `ThemeMode="System"` en `App.xaml` para WPF y `SetColorMode` para el menú de WinForms. Usar los pinceles de Fluent con `DynamicResource`, no colores fijos.
 - **Posición de ventanas**: usar `WindowPlacement`, que trabaja en píxeles físicos. `Left` y `Top` de WPF fallan con monitores de distinta escala.
