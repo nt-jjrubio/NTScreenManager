@@ -17,4 +17,6 @@
 - Aplicación de bandeja: ventana con los perfiles, «Extender» y «Solo un monitor», menú para guardar y gestionar perfiles, opciones y tema claro u oscuro según el sistema.
 - La confirmación de 15 segundos solo se pide la primera vez que se usa cada perfil. Hay una opción para pedirla siempre.
 - Botón «Nuevo perfil…» en la ventana «Gestionar perfiles».
+- Opción «Iniciar con Windows», desactivada por defecto.
+- Registro de errores en `%LOCALAPPDATA%\NTScreenManager\logs`, con un máximo de 1 MB.
 - Los cambios confirmados se guardan en Windows y se mantienen al reiniciar.

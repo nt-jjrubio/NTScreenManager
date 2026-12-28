@@ -59,5 +59,7 @@ La compilación debe terminar sin avisos. Una compilación incremental puede ocu
 - **Estado actual**: usar `DisplayState.Detect`. Una opción está activa si elegirla no cambiaría nada.
 - **Archivos JSON nuevos**: usar `VersionedJsonFile`, que ya resuelve la escritura atómica, la versión, los archivos dañados y el bloqueo.
 - **Interfaz**: `TrayController` lleva el icono y lanza los cambios fuera del hilo de la interfaz. Las ventanas están en `src/NTScreenManager.App/Views` (no `Windows`, que choca con `Windows.Win32`).
+- **Inicio automático**: `AutoStart` guarda la ruta del ejecutable en ejecución. También tiene en cuenta si el usuario lo ha desactivado en el Administrador de tareas (`StartupApproved`). Los tests usan una clave propia de HKCU, nunca la de Windows.
+- **Errores**: en App, mostrarlos con `Messages.ShowError(ex)`, que además los anota en `App.Log`. Los errores de validación de un nombre no se anotan.
 - **Temas**: `ThemeMode="System"` en `App.xaml` para WPF y `SetColorMode` para el menú de WinForms. Usar los pinceles de Fluent con `DynamicResource`, no colores fijos.
 - **Posición de ventanas**: usar `WindowPlacement`, que trabaja en píxeles físicos. `Left` y `Top` de WPF fallan con monitores de distinta escala.

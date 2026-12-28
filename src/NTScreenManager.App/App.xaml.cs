@@ -1,5 +1,6 @@
 using System.Windows;
 using System.Windows.Threading;
+using NTScreenManager.Core.Integration;
 
 namespace NTScreenManager.App;
 
@@ -7,6 +8,8 @@ public partial class App : System.Windows.Application
 {
     private Mutex? _singleInstance;
     private TrayController? _tray;
+
+    internal static ErrorLog Log { get; } = new(ErrorLog.DefaultDirectory);
 
     protected override void OnStartup(StartupEventArgs e)
     {
@@ -20,6 +23,8 @@ public partial class App : System.Windows.Application
         }
 
         DispatcherUnhandledException += OnUnhandledException;
+        AppDomain.CurrentDomain.UnhandledException += (_, args) => Log.Write($"Cierre inesperado: {args.ExceptionObject}");
+        TaskScheduler.UnobservedTaskException += (_, args) => Log.Write(args.Exception);
         _tray = new TrayController(Dispatcher);
     }
 
@@ -34,6 +39,6 @@ public partial class App : System.Windows.Application
     private static void OnUnhandledException(object sender, DispatcherUnhandledExceptionEventArgs e)
     {
         e.Handled = true;
-        Messages.ShowError($"Error inesperado: {e.Exception.Message}");
+        Messages.ShowError(e.Exception);
     }
 }

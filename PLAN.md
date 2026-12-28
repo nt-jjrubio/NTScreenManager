@@ -202,10 +202,12 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 **Estado:** cumplida. 131 tests en verde. Probado con tres monitores reales manejando la aplicación con un guion: pregunta solo la primera vez, revierte sola a los 15 segundos y también al salir sin confirmar. Guardar en Windows al confirmar no genera otro aviso de cambio de pantalla (`WM_DISPLAYCHANGE`), así que no hay segundo cambio de modo. Sin probar: que el cambio guardado se mantiene al reiniciar y el paso de tema claro a oscuro con la aplicación abierta.
 
 ### Fase 6: opciones
-- [ ] Inicio automático con `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, desactivado por defecto.
-- [ ] Registro de errores en `%LOCALAPPDATA%\NTScreenManager\logs`, con límite de tamaño.
+- [x] Inicio automático con `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, desactivado por defecto.
+- [x] Registro de errores en `%LOCALAPPDATA%\NTScreenManager\logs`, con límite de tamaño.
 
 **Aceptación:** con el inicio automático activado, el icono aparece al iniciar sesión sin abrir ninguna ventana. Al desactivarlo, se elimina la entrada del registro.
+
+**Estado:** cumplida, a falta de cerrar sesión y volver a entrar. 142 tests en verde. Con la aplicación real, activar la opción crea la entrada, el comando de esa entrada muestra el icono sin abrir ventanas y desactivarla la elimina sin tocar las demás.
 
 ### Fase 7: empaquetado
 - [ ] `dotnet publish` para `win-x64`: archivo único autocontenido, `ntscreenmanager.exe` (`AssemblyName` de App). La CLI es `ntscreenmanager-cli.exe`. No activar *trimming*, WPF no lo admite.

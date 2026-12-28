@@ -12,6 +12,10 @@
         <TextBlock Margin="0,6,0,0" FontSize="12" TextWrapping="Wrap"
                    Foreground="{DynamicResource TextFillColorSecondaryBrush}"
                    Text="Si no se marca, solo se pide la primera vez que se usa cada perfil o si Windows ajusta algo." />
+        <CheckBox x:Name="AutoStartBox" IsEnabled="False" Margin="0,16,0,0"
+                  Checked="OnAutoStartChanged" Unchecked="OnAutoStartChanged">
+            <TextBlock Text="Iniciar con Windows" TextWrapping="Wrap" />
+        </CheckBox>
         <Button Content="_Cerrar" MinWidth="100" HorizontalAlignment="Right" Margin="0,20,0,0" IsCancel="True" Click="OnClose" />
     </StackPanel>
 </Window>

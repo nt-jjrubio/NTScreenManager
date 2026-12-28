@@ -1,4 +1,5 @@
 using System.Windows;
+using NTScreenManager.Core.Integration;
 using NTScreenManager.Core.Profiles;
 
 namespace NTScreenManager.App.Views;
@@ -7,37 +8,68 @@ namespace NTScreenManager.App.Views;
 public partial class OptionsWindow : Window
 {
     private readonly SettingsStore _store;
+    private readonly AutoStart _autoStart;
 
-    public OptionsWindow(SettingsStore store)
+    // Mientras se cargan los valores guardados, los cambios de las casillas no son del usuario.
+    private bool _loading = true;
+
+    public OptionsWindow(SettingsStore store, AutoStart autoStart)
     {
         InitializeComponent();
         _store = store;
-        Loaded += async (_, _) => await RunAsync(_store.Load);
+        _autoStart = autoStart;
+        Loaded += async (_, _) => await LoadAsync();
     }
 
     private async void OnAlwaysConfirmChanged(object sender, RoutedEventArgs e)
     {
-        // Desactivada mientras se carga el valor guardado: ese cambio no es del usuario.
-        if (!AlwaysConfirmBox.IsEnabled)
+        var value = AlwaysConfirmBox.IsChecked == true;
+        await SaveAsync(() => _store.Update(settings => settings.AlwaysConfirm = value));
+    }
+
+    private async void OnAutoStartChanged(object sender, RoutedEventArgs e)
+    {
+        var value = AutoStartBox.IsChecked == true;
+        await SaveAsync(() => _autoStart.SetEnabled(value));
+    }
+
+    private async Task LoadAsync()
+    {
+        _loading = true;
+        try
+        {
+            var (settings, autoStart) = await Task.Run(() => (_store.Load(), _autoStart.IsEnabled()));
+            AlwaysConfirmBox.IsChecked = settings.AlwaysConfirm;
+            AutoStartBox.IsChecked = autoStart;
+            AlwaysConfirmBox.IsEnabled = AutoStartBox.IsEnabled = true;
+        }
+        catch (Exception ex) when (TrayController.IsExpected(ex))
+        {
+            Messages.ShowError(ex);
+        }
+        finally
+        {
+            _loading = false;
+        }
+    }
+
+    private async Task SaveAsync(Action save)
+    {
+        if (_loading)
         {
             return;
         }
 
-        var value = AlwaysConfirmBox.IsChecked == true;
-        await RunAsync(() => _store.Update(settings => settings.AlwaysConfirm = value));
-    }
-
-    private async Task RunAsync(Func<AppSettings> action)
-    {
         try
         {
-            var settings = await Task.Run(action);
-            AlwaysConfirmBox.IsChecked = settings.AlwaysConfirm;
-            AlwaysConfirmBox.IsEnabled = true;
+            await Task.Run(save);
         }
         catch (Exception ex) when (TrayController.IsExpected(ex))
         {
-            Messages.ShowError(ex.Message);
+            Messages.ShowError(ex);
+
+            // No se ha guardado: las casillas deben mostrar lo que hay de verdad.
+            await LoadAsync();
         }
     }
 

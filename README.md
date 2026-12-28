@@ -20,6 +20,8 @@ dotnet run --project src/NTScreenManager.App
 - **Clic izquierdo** en el icono de la bandeja: elegir perfil, «Extender» o «Solo un monitor».
 - **Clic derecho**: guardar la configuración actual como perfil, gestionar perfiles, opciones y salir.
 
+En **Opciones** se puede activar el inicio con Windows y pedir confirmación en todos los cambios. Los errores se anotan en `%LOCALAPPDATA%\NTScreenManager\logs`.
+
 ## Compilar y probar
 
 ```

@@ -5,6 +5,7 @@ using System.Windows.Threading;
 using Microsoft.Win32;
 using NTScreenManager.App.Views;
 using NTScreenManager.Core.Displays;
+using NTScreenManager.Core.Integration;
 using NTScreenManager.Core.Profiles;
 using Forms = System.Windows.Forms;
 
@@ -74,7 +75,7 @@ internal sealed class TrayController : IDisposable
         var menu = new Forms.ContextMenuStrip();
         menu.Items.Add("Guardar perfil…", null, (_, _) => ShowDialog(() => NameDialog.ForNewProfile(_profiles, _switcher)));
         menu.Items.Add("Gestionar perfiles…", null, (_, _) => ShowDialog(() => new ProfilesWindow(_profiles, _switcher)));
-        menu.Items.Add("Opciones…", null, (_, _) => ShowDialog(() => new OptionsWindow(_settings)));
+        menu.Items.Add("Opciones…", null, (_, _) => ShowDialog(() => new OptionsWindow(_settings, new AutoStart(Environment.ProcessPath!))));
         menu.Items.Add(new Forms.ToolStripSeparator());
         menu.Items.Add("Salir", null, async (_, _) => await ExitAsync());
         return menu;
@@ -182,6 +183,7 @@ internal sealed class TrayController : IDisposable
         catch (Exception ex) when (IsExpected(ex))
         {
             // Nadie ha pedido nada: si el problema sigue, se verá al abrir la ventana.
+            App.Log.Write(ex);
             _icon.Text = "NTScreenManager";
         }
     }
@@ -213,9 +215,10 @@ internal sealed class TrayController : IDisposable
         {
             await action();
         }
-        catch (Exception ex) when (IsExpected(ex))
+        catch (Exception ex)
         {
-            Messages.ShowError(ex.Message);
+            // También los inesperados: nadie espera a la tarea del cambio y el fallo pasaría inadvertido.
+            Messages.ShowError(ex);
         }
     }
 
@@ -225,6 +228,9 @@ internal sealed class TrayController : IDisposable
     private void WarnCorrupt(string backup) =>
         Warn($"Un archivo de datos estaba dañado y se empieza de cero. Se ha conservado en {backup}");
 
-    private void Warn(string message) => _dispatcher.InvokeAsync(
-        () => _icon.ShowBalloonTip(10_000, "NTScreenManager", message, Forms.ToolTipIcon.Warning));
+    private void Warn(string message)
+    {
+        App.Log.Write(message);
+        _dispatcher.InvokeAsync(() => _icon.ShowBalloonTip(10_000, "NTScreenManager", message, Forms.ToolTipIcon.Warning));
+    }
 }

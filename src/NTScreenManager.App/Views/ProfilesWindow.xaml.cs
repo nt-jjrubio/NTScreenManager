@@ -38,7 +38,7 @@ public partial class ProfilesWindow : Window
         }
         catch (Exception ex) when (TrayController.IsExpected(ex))
         {
-            Messages.ShowError(ex.Message);
+            Messages.ShowError(ex);
         }
     }
 
