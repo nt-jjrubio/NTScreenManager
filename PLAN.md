@@ -160,18 +160,20 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 **Estado:** cumplida. 66 tests en verde, incluidos guardar y cargar con todos los fixtures y con 0, 1 y 20 perfiles. La CLI se ha probado con los monitores reales.
 
 ### Fase 3: aplicar perfiles
-- [ ] Construir la configuración: localizar cada monitor por `devicePath`, resolver `adapterId` y target actuales, y asignar un source distinto a cada monitor de un mismo adaptador.
-- [ ] Incluir solo las rutas del perfil; las omitidas se apagan.
-- [ ] Validar con `SDC_VALIDATE | SDC_USE_SUPPLIED_DISPLAY_CONFIG`.
-- [ ] Aplicar con `SDC_APPLY | SDC_USE_SUPPLIED_DISPLAY_CONFIG`, **sin** `SDC_SAVE_TO_DATABASE` hasta que se confirme.
-- [ ] Si la validación exacta falla, probar con `SDC_ALLOW_CHANGES` y avisar de lo que haya cambiado.
-- [ ] Releer después de aplicar y comparar con el perfil.
-- [ ] Traducir los errores habituales a mensajes claros: monitor ausente, configuración no admitida por la gráfica y sesión de escritorio remoto.
-- [ ] CLI `apply <nombre> [--dry-run]`. En la CLI, el cambio real también pide confirmación y revierte a los 15 segundos.
+- [x] Construir la configuración: localizar cada monitor por `devicePath`, resolver `adapterId` y target actuales, y asignar un source distinto a cada monitor de un mismo adaptador.
+- [x] Incluir solo las rutas del perfil; las omitidas se apagan.
+- [x] Validar con `SDC_VALIDATE | SDC_USE_SUPPLIED_DISPLAY_CONFIG`.
+- [x] Aplicar con `SDC_APPLY | SDC_USE_SUPPLIED_DISPLAY_CONFIG`, **sin** `SDC_SAVE_TO_DATABASE` hasta que se confirme.
+- [x] Si la validación exacta falla, probar con `SDC_ALLOW_CHANGES` y avisar de lo que haya cambiado.
+- [x] Releer después de aplicar y comparar con el perfil.
+- [x] Traducir los errores habituales a mensajes claros: monitor ausente, configuración no admitida por la gráfica y sesión de escritorio remoto.
+- [x] CLI `apply <nombre> [--dry-run]`. En la CLI, el cambio real también pide confirmación y revierte a los 15 segundos.
 
 **Tests mínimos:** perfiles con conjuntos de monitores iguales, solapados y sin ninguno en común, ids cambiados tras reiniciar, monitor ausente, perfil vacío, dos monitores del mismo modelo, dos adaptadores, coordenadas negativas, rotación y fallo de validación sin llegar a aplicar.
 
 **Aceptación:** tests en verde y, con permiso del usuario, cinco cambios seguidos entre al menos tres perfiles distintos sin diferencias. Repetir tras reiniciar el PC.
+
+**Estado:** 100 tests en verde y, con tres monitores reales, cinco cambios seguidos entre cuatro perfiles sin diferencias y reversión correcta sin confirmar. **Pendiente: repetir los cambios tras reiniciar el PC.**
 
 ### Fase 4: Extender y Solo un monitor
 - [ ] Guardar automáticamente la disposición cuando todos los monitores conectados estén activos, una por combinación de monitores.

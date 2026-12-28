@@ -98,4 +98,18 @@ public class ProfileCollectionTests
         Assert.Throws<ProfileException>(() => profiles.Add("B", []));
         Assert.Throws<ProfileException>(() => profiles.Overwrite(profiles.Items[0].Id, []));
     }
+
+    [Fact]
+    public void Confirmar_se_ignora_si_el_perfil_cambio_o_se_borro_mientras_tanto()
+    {
+        var profiles = new ProfileCollection();
+        var id = profiles.Add("A", One).Id;
+
+        profiles.Confirm(id, Two);
+        profiles.Confirm(Guid.NewGuid(), One);
+        Assert.False(profiles.Items[0].Confirmed);
+
+        profiles.Confirm(id, One);
+        Assert.True(profiles.Items[0].Confirmed);
+    }
 }

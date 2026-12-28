@@ -9,3 +9,6 @@
 - Perfiles: guardar la configuración actual, renombrar, duplicar, reordenar, sobrescribir y borrar. Se rechazan las pantallas duplicadas.
 - Almacén de perfiles en `%APPDATA%\NTScreenManager\profiles.json`. Si el archivo está dañado, se conserva como `.bak` y se avisa.
 - CLI: `list`, `save` y `delete`.
+- Aplicar perfiles con validación previa, comparación posterior y vuelta a la configuración anterior si no se confirma o algo falla.
+- CLI: `apply`, con confirmación de 15 segundos y la opción `--dry-run`.
+- Mensajes claros cuando falta un monitor, la gráfica no admite la configuración o la sesión es de escritorio remoto.

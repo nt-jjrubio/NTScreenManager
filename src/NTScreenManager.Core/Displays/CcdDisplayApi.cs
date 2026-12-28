@@ -2,6 +2,7 @@ using System.Runtime.CompilerServices;
 using Windows.Win32;
 using Windows.Win32.Devices.Display;
 using Windows.Win32.Foundation;
+using Windows.Win32.UI.WindowsAndMessaging;
 
 namespace NTScreenManager.Core.Displays;
 
@@ -34,25 +35,35 @@ public sealed class CcdDisplayApi : IDisplayApi
         return new DisplaySnapshot(paths, modes, sourceNames, targetNames);
     }
 
-    public void Validate(DisplayConfiguration configuration) =>
-        Set(configuration, SET_DISPLAY_CONFIG_FLAGS.SDC_VALIDATE);
+    public bool IsRemoteSession => PInvoke.GetSystemMetrics(SYSTEM_METRICS_INDEX.SM_REMOTESESSION) != 0;
 
-    public void Apply(DisplayConfiguration configuration) =>
-        Set(configuration, SET_DISPLAY_CONFIG_FLAGS.SDC_APPLY);
+    public void Validate(DisplayConfiguration configuration, bool allowChanges) =>
+        Set(configuration, SET_DISPLAY_CONFIG_FLAGS.SDC_VALIDATE, allowChanges);
 
-    private static void Set(DisplayConfiguration configuration, SET_DISPLAY_CONFIG_FLAGS action)
+    public void Apply(DisplayConfiguration configuration, bool allowChanges) =>
+        Set(configuration, SET_DISPLAY_CONFIG_FLAGS.SDC_APPLY, allowChanges);
+
+    public void ApplySavedByWindows() => ThrowIfFailed(
+        nameof(PInvoke.SetDisplayConfig),
+        PInvoke.SetDisplayConfig(
+            [], [], SET_DISPLAY_CONFIG_FLAGS.SDC_APPLY | SET_DISPLAY_CONFIG_FLAGS.SDC_USE_DATABASE_CURRENT));
+
+    private static void Set(DisplayConfiguration configuration, SET_DISPLAY_CONFIG_FLAGS action, bool allowChanges)
     {
         if (!configuration.Paths.Any(path => path.IsActive))
         {
             throw new ArgumentException("La configuración no deja ningún monitor activo.", nameof(configuration));
         }
 
+        var flags = action | SET_DISPLAY_CONFIG_FLAGS.SDC_USE_SUPPLIED_DISPLAY_CONFIG;
+        if (allowChanges)
+        {
+            flags |= SET_DISPLAY_CONFIG_FLAGS.SDC_ALLOW_CHANGES;
+        }
+
         var paths = configuration.Paths.Select(CcdConversions.ToNative).ToArray();
         var modes = configuration.Modes.Select(CcdConversions.ToNative).ToArray();
-
-        var error = PInvoke.SetDisplayConfig(
-            paths, modes, action | SET_DISPLAY_CONFIG_FLAGS.SDC_USE_SUPPLIED_DISPLAY_CONFIG);
-        ThrowIfFailed(nameof(PInvoke.SetDisplayConfig), error);
+        ThrowIfFailed(nameof(PInvoke.SetDisplayConfig), PInvoke.SetDisplayConfig(paths, modes, flags));
     }
 
     private static (WIN32_ERROR, (DISPLAYCONFIG_PATH_INFO[], DISPLAYCONFIG_MODE_INFO[])) QueryAllPaths()

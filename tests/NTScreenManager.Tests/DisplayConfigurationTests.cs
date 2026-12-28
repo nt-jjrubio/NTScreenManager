@@ -28,7 +28,7 @@ public class DisplayConfigurationTests
     {
         var empty = new DisplayConfiguration([], []);
 
-        Assert.Throws<ArgumentException>(() => new CcdDisplayApi().Validate(empty));
-        Assert.Throws<ArgumentException>(() => new CcdDisplayApi().Apply(empty));
+        Assert.Throws<ArgumentException>(() => new CcdDisplayApi().Validate(empty, allowChanges: false));
+        Assert.Throws<ArgumentException>(() => new CcdDisplayApi().Apply(empty, allowChanges: false));
     }
 }

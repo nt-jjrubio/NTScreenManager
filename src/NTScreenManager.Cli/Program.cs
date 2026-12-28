@@ -25,6 +25,12 @@ try
         case ["save", var name, "--overwrite"]:
             return ProfileCommands.Save(store, api, name, overwrite: true);
 
+        case ["apply", var name]:
+            return ApplyCommand.Run(store, api, name, dryRun: false);
+
+        case ["apply", var name, "--dry-run"]:
+            return ApplyCommand.Run(store, api, name, dryRun: true);
+
         case ["delete", var name]:
             return ProfileCommands.Delete(store, name);
 
@@ -42,12 +48,14 @@ try
                   save <nombre>               guarda la configuración actual como perfil nuevo
                   save <nombre> --overwrite   lo mismo, y si el perfil ya existe lo sustituye
                   delete <nombre>             borra un perfil
+                  apply <nombre>              aplica un perfil y pide confirmarlo en 15 segundos
+                  apply <nombre> --dry-run    comprueba si se puede aplicar, sin cambiar nada
 
                 Los nombres con espacios van entre comillas.
                 """);
             return 0;
 
-        case ["list" or "save" or "delete", ..]:
+        case ["list" or "save" or "delete" or "apply", ..]:
             Console.Error.WriteLine($"Argumentos no válidos para {args[0]}. Los nombres con espacios van entre comillas.");
             return 2;
 

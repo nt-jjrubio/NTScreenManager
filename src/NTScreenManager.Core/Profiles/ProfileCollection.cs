@@ -80,6 +80,16 @@ public sealed class ProfileCollection
         _items[index] = _items[index] with { Monitors = monitors, Confirmed = false };
     }
 
+    /// <summary>Anota que el usuario ha confirmado esta disposición, salvo que se haya cambiado mientras tanto.</summary>
+    public void Confirm(Guid id, IReadOnlyList<ProfileMonitor> monitors)
+    {
+        var index = _items.FindIndex(item => item.Id == id);
+        if (index >= 0 && _items[index].Monitors.SequenceEqual(monitors))
+        {
+            _items[index] = _items[index] with { Confirmed = true };
+        }
+    }
+
     public void Delete(Guid id) => _items.RemoveAt(IndexOf(id));
 
     // El perfil puede haberse borrado desde otra instancia (la App y la CLI comparten archivo).

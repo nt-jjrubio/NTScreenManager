@@ -49,3 +49,7 @@ La compilación debe terminar sin avisos. Una compilación incremental puede ocu
 - **Perfiles**: `resolution` guarda la resolución de antes de girar, como `sourceMode`. Para mostrarla, usar `PixelSize.Rotated`.
 - **Almacén**: modificar siempre con `ProfileStore.Update`, que lee, cambia y guarda bajo un bloqueo entre procesos. App y CLI comparten el archivo, así que no hay que guardar una lista cargada antes. Un archivo de una versión posterior no se toca.
 - **Tests**: `AllFixtures` reúne todos los volcados, reales y sintéticos. Los tests del almacén usan carpetas temporales, nunca `%APPDATA%`.
+- **Aplicar**: usar siempre `ProfileApplier` (`Prepare` y `Apply`), nunca `IDisplayApi.Apply` directamente. Revierte si no se confirma, si falla la lectura posterior o si hay una excepción. Si tampoco puede revertir, recurre a la configuración guardada por Windows.
+- **Persistencia**: los cambios no se guardan en la base de datos de Windows (llega en la fase 5), así que al reiniciar vuelve la configuración que Windows tenía guardada.
+- **Nombres `\\.\DISPLAYn`**: dependen del source asignado y pueden intercambiarse entre monitores al cambiar de perfil. No usarlos para identificar un monitor.
+- **`apply` sin teclado**: la confirmación lee la entrada estándar. Si está vacía o cerrada, se revierte al momento.
