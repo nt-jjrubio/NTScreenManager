@@ -4,7 +4,7 @@ Aplicación de bandeja para Windows que cambia entre configuraciones de pantalla
 
 Inspirada en [KDEScreenManager](https://github.com/nt-jjrubio/KDEScreenManager).
 
-> **En desarrollo.** Todavía no hay descargas: hay que [generar el ejecutable](#generar-el-ejecutable). Las fases previstas están en [PLAN.md](PLAN.md).
+> **Versión preliminar.** Los ejecutables están en [Releases](https://github.com/nt-jjrubio/NTScreenManager/releases). Las fases previstas están en [PLAN.md](PLAN.md).
 
 ## Requisitos
 
@@ -31,7 +31,7 @@ Si falla porque el archivo está en uso, cierra la aplicación (clic derecho en 
 
 ## Instalar
 
-1. Copia `ntscreenmanager.exe` a una carpeta fija del equipo, por ejemplo `%LOCALAPPDATA%\Programs\NTScreenManager`.
+1. Descarga `ntscreenmanager.exe` de [Releases](https://github.com/nt-jjrubio/NTScreenManager/releases), o [genéralo](#generar-el-ejecutable), y cópialo a una carpeta fija del equipo, por ejemplo `%LOCALAPPDATA%\Programs\NTScreenManager`.
 2. Ábrelo. No sale ninguna ventana: aparece un icono de dos monitores junto al reloj.
 3. Windows 11 puede ocultarlo. Pulsa la flecha **^** de la bandeja y arrastra el icono a la barra de tareas, o actívalo en Configuración > Personalización > Barra de tareas > Otros iconos de la bandeja del sistema.
 4. Si quieres que arranque solo, clic derecho en el icono, «Opciones…» e «Iniciar con Windows». Si después mueves el archivo, vuelve a activarlo.

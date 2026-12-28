@@ -215,7 +215,7 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 
 **Aceptación:** los dos `.exe`, copiados a mano, funcionan en un Windows sin .NET instalado y sin permisos de administrador.
 
-**Estado:** en comprobación. Se generan los dos archivos únicos y la CLI funciona sin usar el .NET instalado. Falta usar la aplicación de bandeja publicada y probar los dos en un Windows sin .NET.
+**Estado:** en comprobación. Se generan los dos archivos únicos y ambos funcionan sin usar el .NET instalado: la CLI lee monitores y perfiles, y la aplicación de bandeja muestra el icono, los perfiles y las opciones. Falta probarlos en un Windows sin .NET.
 
 ### Fase 8: CI/CD y releases
 - [x] Versión en un único sitio (`Directory.Build.props`). Primera: 0.1.0.
