@@ -4,7 +4,12 @@ namespace NTScreenManager.Core.Displays;
 
 public readonly record struct PixelPoint(int X, int Y);
 
-public readonly record struct PixelSize(uint Width, uint Height);
+public readonly record struct PixelSize(uint Width, uint Height)
+{
+    /// <summary>Tamaño que ocupa en el escritorio tras aplicar la rotación.</summary>
+    public PixelSize Rotated(DisplayRotation rotation) =>
+        rotation is DisplayRotation.Rotate90 or DisplayRotation.Rotate270 ? new PixelSize(Height, Width) : this;
+}
 
 /// <summary>Fracción, tal como la da Windows. No se redondea.</summary>
 public readonly record struct Rational(uint Numerator, uint Denominator)

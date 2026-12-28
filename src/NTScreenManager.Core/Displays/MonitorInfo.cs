@@ -16,10 +16,7 @@ public sealed record MonitorInfo(
     /// <summary>
     /// Espacio que ocupa en el escritorio. <see cref="Resolution"/> es la de antes de girar, como la da Windows.
     /// </summary>
-    public PixelSize? DesktopSize =>
-        Rotation is DisplayRotation.Rotate90 or DisplayRotation.Rotate270 && Resolution is { } size
-            ? new PixelSize(size.Height, size.Width)
-            : Resolution;
+    public PixelSize? DesktopSize => Rotation is { } rotation ? Resolution?.Rotated(rotation) : Resolution;
 
     /// <summary>
     /// Reduce el volcado a un elemento por monitor conectado. Windows devuelve una ruta por cada
@@ -36,9 +33,7 @@ public sealed record MonitorInfo(
     {
         var (source, target) = (path.Source, path.Target);
         var name = snapshot.TargetNames.First(n => n.AdapterId == target.AdapterId && n.Id == target.Id);
-        var friendlyName = string.IsNullOrWhiteSpace(name.FriendlyName)
-            ? GenericName(target.OutputTechnology)
-            : name.FriendlyName;
+        var friendlyName = DisplayName(name, target.OutputTechnology);
 
         if (!path.IsActive)
         {
@@ -60,6 +55,10 @@ public sealed record MonitorInfo(
             targetMode?.VSyncFreq ?? target.RefreshRate,
             target.Rotation);
     }
+
+    /// <summary>Nombre del monitor o, si Windows no lo da, uno genérico con el conector.</summary>
+    internal static string DisplayName(TargetName? name, OutputTechnology connector) =>
+        string.IsNullOrWhiteSpace(name?.FriendlyName) ? GenericName(connector) : name.FriendlyName;
 
     private static DisplayMode? FindMode(DisplaySnapshot snapshot, uint index) =>
         index < snapshot.Modes.Count ? snapshot.Modes[(int)index] : null;

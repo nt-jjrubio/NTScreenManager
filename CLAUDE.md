@@ -46,3 +46,6 @@ La compilación debe terminar sin avisos. Una compilación incremental puede ocu
 - **WPF y WinForms**: App activa ambos (WinForms solo por `NotifyIcon`), así que nombres como `Application` o `MessageBox` son ambiguos y hay que calificarlos.
 - **Rotación**: `sourceMode` da ancho y alto **antes** de girar. Comprobado con un monitor de 2560 x 1440 a 90°: `sourceMode` sigue en 2560 x 1440 y el escritorio mide 1440 x 2560. Si se intercambian al aplicar, `SetDisplayConfig` falla con el error 31. Para colocar monitores hay que usar el tamaño girado (`MonitorInfo.DesktopSize`).
 - **Volcados**: `status --raw` contiene rutas de dispositivo reales. Para crear fixtures, usar siempre `status --raw --anonymize`.
+- **Perfiles**: `resolution` guarda la resolución de antes de girar, como `sourceMode`. Para mostrarla, usar `PixelSize.Rotated`.
+- **Almacén**: modificar siempre con `ProfileStore.Update`, que lee, cambia y guarda bajo un bloqueo entre procesos. App y CLI comparten el archivo, así que no hay que guardar una lista cargada antes. Un archivo de una versión posterior no se toca.
+- **Tests**: `AllFixtures` reúne todos los volcados, reales y sintéticos. Los tests del almacén usan carpetas temporales, nunca `%APPDATA%`.

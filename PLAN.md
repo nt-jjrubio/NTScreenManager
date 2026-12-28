@@ -149,13 +149,15 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 **Si la prueba falla, parar y revisar el diseño antes de seguir.**
 
 ### Fase 2: perfiles y almacenamiento
-- [ ] Modelos, serialización y almacén con escritura atómica.
-- [ ] Capturar la configuración actual como perfil. Rechazar las pantallas duplicadas (dos targets con el mismo source).
-- [ ] Renombrar, duplicar, reordenar, sobrescribir y borrar. Nombres únicos, sin distinguir mayúsculas.
-- [ ] Si el JSON está corrupto, conservarlo como `.bak` y avisar. No sobrescribirlo en silencio.
-- [ ] CLI `list`, `save <nombre>` y `delete <nombre>`.
+- [x] Modelos, serialización y almacén con escritura atómica.
+- [x] Capturar la configuración actual como perfil. Rechazar las pantallas duplicadas (dos targets con el mismo source).
+- [x] Renombrar, duplicar, reordenar, sobrescribir y borrar. Nombres únicos, sin distinguir mayúsculas.
+- [x] Si el JSON está corrupto, conservarlo como `.bak` y avisar. No sobrescribirlo en silencio.
+- [x] CLI `list`, `save <nombre>` y `delete <nombre>`.
 
 **Aceptación:** guardar y volver a cargar un perfil da exactamente los mismos datos. Tests con todos los fixtures y con 0, 1 y 20 perfiles.
+
+**Estado:** cumplida. 66 tests en verde, incluidos guardar y cargar con todos los fixtures y con 0, 1 y 20 perfiles. La CLI se ha probado con los monitores reales.
 
 ### Fase 3: aplicar perfiles
 - [ ] Construir la configuración: localizar cada monitor por `devicePath`, resolver `adapterId` y target actuales, y asignar un source distinto a cada monitor de un mismo adaptador.

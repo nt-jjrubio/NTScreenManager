@@ -4,7 +4,7 @@ Aplicación de bandeja para Windows que cambia entre configuraciones de pantalla
 
 Inspirada en [KDEScreenManager](https://github.com/nt-jjrubio/KDEScreenManager).
 
-> **En desarrollo.** De momento solo lee la configuración de pantallas desde la consola: todavía no guarda ni aplica perfiles. Las fases previstas están en [PLAN.md](PLAN.md).
+> **En desarrollo.** De momento lee la configuración de pantallas y guarda perfiles desde la consola, pero todavía no los aplica. Las fases previstas están en [PLAN.md](PLAN.md).
 
 ## Requisitos
 
