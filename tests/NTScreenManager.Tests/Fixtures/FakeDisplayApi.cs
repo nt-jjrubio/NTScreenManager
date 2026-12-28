@@ -54,6 +54,17 @@ internal sealed class FakeDisplayApi(DisplaySnapshot snapshot) : IDisplayApi
         };
     }
 
+    /// <summary>Resultado de extender con la disposición que elige Windows.</summary>
+    public Func<DisplaySnapshot, DisplaySnapshot> Extend { get; set; } = s => s;
+
+    public void ValidateExtend() => Calls.Add("validar extender");
+
+    public void ApplyExtend()
+    {
+        Calls.Add("extender");
+        Current = Extend(Current);
+    }
+
     public void ApplySavedByWindows() => Calls.Add("restaurar la de Windows");
 
     private static bool SameEnds(DisplayPath a, DisplayPath b) =>

@@ -24,12 +24,7 @@ public class ProfileCaptureTests
     [Fact]
     public void Rechaza_las_pantallas_duplicadas_e_indica_cuales_son()
     {
-        var snapshot = SyntheticSnapshot.Create(2, 2);
-        var firstSource = snapshot.Paths.First(p => p.IsActive).Source;
-        snapshot = snapshot with
-        {
-            Paths = snapshot.Paths.Select(p => p.IsActive ? p with { Source = firstSource } : p).ToList(),
-        };
+        var snapshot = SyntheticSnapshot.Mirror(SyntheticSnapshot.Create(2, 2));
 
         var exception = Assert.Throws<ProfileException>(() => ProfileCapture.FromSnapshot(snapshot));
 

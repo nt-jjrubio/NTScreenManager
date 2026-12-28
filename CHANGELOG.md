@@ -12,3 +12,5 @@
 - Aplicar perfiles con validación previa, comparación posterior y vuelta a la configuración anterior si no se confirma o algo falla.
 - CLI: `apply`, con confirmación de 15 segundos y la opción `--dry-run`.
 - Mensajes claros cuando falta un monitor, la gráfica no admite la configuración o la sesión es de escritorio remoto.
+- «Extender» y «Solo un monitor», con la última disposición conocida, y sus comandos `extend` y `single` en la CLI.
+- `status` indica si la configuración actual es un perfil, extendida, de un solo monitor o personalizada.

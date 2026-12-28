@@ -1,28 +1,29 @@
 using System.Text.Json;
 using NTScreenManager.Core.Displays;
+using NTScreenManager.Core.Profiles;
 
 namespace NTScreenManager.Cli;
 
 internal static class StatusCommand
 {
-    public static int Run(IDisplayApi api, string[] options)
+    public static int Run(AppData data, string[] options)
     {
         switch (options)
         {
             case []:
-                WriteText(MonitorInfo.FromSnapshot(api.Query()));
+                WriteText(Read(data));
                 return 0;
 
             case ["--json"]:
-                WriteJson(MonitorInfo.FromSnapshot(api.Query()));
+                WriteJson(Read(data));
                 return 0;
 
             case ["--raw"]:
-                WriteJson(api.Query());
+                WriteJson(data.Api.Query());
                 return 0;
 
             case ["--raw", "--anonymize"]:
-                WriteJson(SnapshotAnonymizer.Anonymize(api.Query()));
+                WriteJson(SnapshotAnonymizer.Anonymize(data.Api.Query()));
                 return 0;
 
             default:
@@ -31,11 +32,31 @@ internal static class StatusCommand
         }
     }
 
+    private sealed record Status(DisplayState State, IReadOnlyList<MonitorInfo> Monitors);
+
+    private static Status Read(AppData data)
+    {
+        data.RememberLayout();
+        var snapshot = data.Api.Query();
+        return new Status(
+            DisplayState.Detect(snapshot, data.Layouts.Load(), data.Profiles.Load()), MonitorInfo.FromSnapshot(snapshot));
+    }
+
+    private static string StateText(DisplayState state) => state.Kind switch
+    {
+        DisplayStateKind.Profile => $"perfil «{state.Name}»",
+        DisplayStateKind.Extended => "extendido",
+        DisplayStateKind.Single => $"solo {state.Name}",
+        _ => "personalizado",
+    };
+
     private static void WriteJson<T>(T value) =>
         Console.WriteLine(JsonSerializer.Serialize(value, DisplayJson.Options));
 
-    private static void WriteText(IReadOnlyList<MonitorInfo> monitors)
+    private static void WriteText(Status status)
     {
+        var monitors = status.Monitors;
+        Console.WriteLine($"Estado: {StateText(status.State)}.");
         Console.WriteLine($"Monitores conectados: {monitors.Count}. Activos: {monitors.Count(m => m.IsActive)}.");
 
         foreach (var monitor in monitors)

@@ -29,6 +29,19 @@ public static class ProfileCapture
         return active.Select(path => Capture(snapshot, path)).ToList();
     }
 
+    /// <summary>Como <see cref="FromSnapshot"/>, pero devuelve <c>null</c> si no se puede guardar.</summary>
+    public static IReadOnlyList<ProfileMonitor>? TryFromSnapshot(DisplaySnapshot snapshot)
+    {
+        try
+        {
+            return FromSnapshot(snapshot);
+        }
+        catch (ProfileException)
+        {
+            return null;
+        }
+    }
+
     private static ProfileMonitor Capture(DisplaySnapshot snapshot, DisplayPath path)
     {
         var monitor = FindName(snapshot, path);

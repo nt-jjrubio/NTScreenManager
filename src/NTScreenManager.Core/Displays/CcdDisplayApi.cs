@@ -43,10 +43,17 @@ public sealed class CcdDisplayApi : IDisplayApi
     public void Apply(DisplayConfiguration configuration, bool allowChanges) =>
         Set(configuration, SET_DISPLAY_CONFIG_FLAGS.SDC_APPLY, allowChanges);
 
-    public void ApplySavedByWindows() => ThrowIfFailed(
-        nameof(PInvoke.SetDisplayConfig),
-        PInvoke.SetDisplayConfig(
-            [], [], SET_DISPLAY_CONFIG_FLAGS.SDC_APPLY | SET_DISPLAY_CONFIG_FLAGS.SDC_USE_DATABASE_CURRENT));
+    public void ValidateExtend() =>
+        SetTopology(SET_DISPLAY_CONFIG_FLAGS.SDC_VALIDATE | SET_DISPLAY_CONFIG_FLAGS.SDC_TOPOLOGY_EXTEND);
+
+    public void ApplyExtend() =>
+        SetTopology(SET_DISPLAY_CONFIG_FLAGS.SDC_APPLY | SET_DISPLAY_CONFIG_FLAGS.SDC_TOPOLOGY_EXTEND);
+
+    public void ApplySavedByWindows() =>
+        SetTopology(SET_DISPLAY_CONFIG_FLAGS.SDC_APPLY | SET_DISPLAY_CONFIG_FLAGS.SDC_USE_DATABASE_CURRENT);
+
+    private static void SetTopology(SET_DISPLAY_CONFIG_FLAGS flags) =>
+        ThrowIfFailed(nameof(PInvoke.SetDisplayConfig), PInvoke.SetDisplayConfig([], [], flags));
 
     private static void Set(DisplayConfiguration configuration, SET_DISPLAY_CONFIG_FLAGS action, bool allowChanges)
     {

@@ -53,3 +53,8 @@ La compilación debe terminar sin avisos. Una compilación incremental puede ocu
 - **Persistencia**: los cambios no se guardan en la base de datos de Windows (llega en la fase 5), así que al reiniciar vuelve la configuración que Windows tenía guardada.
 - **Nombres `\\.\DISPLAYn`**: dependen del source asignado y pueden intercambiarse entre monitores al cambiar de perfil. No usarlos para identificar un monitor.
 - **`apply` sin teclado**: la confirmación lee la entrada estándar. Si está vacía o cerrada, se revierte al momento.
+- **Disposiciones**: `layouts.json` guarda la última disposición con todos los monitores activos, una por combinación conectada, igual que la aplicación original. Llamar a `LayoutStore.RememberCurrent` antes de cada cambio y después de confirmarlo, nunca con un cambio pendiente de confirmar.
+- **«Extender»**: es la última disposición con todos los monitores activos, aunque venga de aplicar un perfil. Con `SDC_TOPOLOGY_EXTEND`, Windows puede dejar un monitor apagado sin dar error: `ProfileApplier` lo detecta y revierte.
+- **«Solo un monitor»**: el orden de búsqueda del modo está en `SingleMonitor.Resolve`. Si no se conoce ninguno, se entrega la ruta sin modos y con `SDC_ALLOW_CHANGES`.
+- **Estado actual**: usar `DisplayState.Detect`. Una opción está activa si elegirla no cambiaría nada.
+- **Archivos JSON nuevos**: usar `VersionedJsonFile`, que ya resuelve la escritura atómica, la versión, los archivos dañados y el bloqueo.

@@ -26,7 +26,7 @@ public static class ConfigurationBuilder
                 $"No se ha cambiado nada porque falta por conectar: {string.Join(", ", missing.Select(m => m.FriendlyName))}.");
         }
 
-        var candidates = monitors.Select(monitor => FindPaths(monitor, snapshot)).ToList();
+        var candidates = monitors.Select(monitor => FindPaths(monitor.DevicePath, snapshot)).ToList();
         var assigned = AssignSources(candidates);
 
         var paths = new List<DisplayPath>();
@@ -59,13 +59,43 @@ public static class ConfigurationBuilder
     /// <summary>Monitores del perfil que no están conectados.</summary>
     public static IReadOnlyList<ProfileMonitor> FindMissing(
         IReadOnlyList<ProfileMonitor> monitors, DisplaySnapshot snapshot) =>
-        monitors.Where(monitor => FindPaths(monitor, snapshot).Count == 0).ToList();
+        monitors.Where(monitor => FindPaths(monitor.DevicePath, snapshot).Count == 0).ToList();
+
+    /// <summary>Enciende un solo monitor y deja que Windows elija el modo. Requiere permitir cambios.</summary>
+    /// <exception cref="ProfileException">El monitor no está conectado.</exception>
+    public static DisplayConfiguration BuildSingleWithoutMode(string devicePath, DisplaySnapshot snapshot)
+    {
+        var path = FindPaths(devicePath, snapshot).FirstOrDefault()
+            ?? throw new ProfileException("El monitor no está conectado.");
+
+        return new DisplayConfiguration(
+            [
+                new DisplayPath(
+                    path.Source with { ModeIndex = DisplayPath.NoMode, StatusFlags = 0 },
+                    path.Target with
+                    {
+                        ModeIndex = DisplayPath.NoMode,
+                        Rotation = DisplayRotation.None,
+                        Scaling = DisplayScaling.Preferred,
+                        RefreshRate = new Rational(0, 0),
+                        ScanLineOrdering = ScanLineOrdering.Unspecified,
+                        StatusFlags = 0,
+                    },
+                    DisplayPath.ActiveFlag),
+            ],
+            []);
+    }
+
+    /// <summary>Comprueba que la gráfica tiene un source para cada monitor.</summary>
+    /// <exception cref="ProfileException">No puede usarlos todos a la vez.</exception>
+    public static void EnsureCanActivate(IEnumerable<string> devicePaths, DisplaySnapshot snapshot) =>
+        AssignSources(devicePaths.Select(devicePath => FindPaths(devicePath, snapshot)).ToList());
 
     /// <summary>Rutas posibles de un monitor, una por source. La activa va primero, para cambiar lo mínimo.</summary>
-    private static List<DisplayPath> FindPaths(ProfileMonitor monitor, DisplaySnapshot snapshot)
+    private static List<DisplayPath> FindPaths(string devicePath, DisplaySnapshot snapshot)
     {
         var targets = snapshot.TargetNames
-            .Where(name => name.DevicePath.Equals(monitor.DevicePath, StringComparison.OrdinalIgnoreCase))
+            .Where(name => name.DevicePath.Equals(devicePath, StringComparison.OrdinalIgnoreCase))
             .Select(name => (name.AdapterId, name.Id))
             .ToHashSet();
 
@@ -110,7 +140,7 @@ public static class ConfigurationBuilder
         {
             if (!TryAssign(monitor, []))
             {
-                throw new ProfileException("La gráfica no puede usar a la vez todos los monitores del perfil.");
+                throw new ProfileException("La gráfica no puede usar a la vez todos esos monitores.");
             }
         }
 

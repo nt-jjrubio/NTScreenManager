@@ -5,9 +5,9 @@ namespace NTScreenManager.Cli;
 
 internal static class ProfileCommands
 {
-    public static int List(ProfileStore store)
+    public static int List(AppData data)
     {
-        var profiles = store.Load().Items;
+        var profiles = data.Profiles.Load().Items;
         if (profiles.Count == 0)
         {
             Console.WriteLine("No hay perfiles. Crea el primero con: save <nombre>");
@@ -29,10 +29,11 @@ internal static class ProfileCommands
         return 0;
     }
 
-    public static int Save(ProfileStore store, IDisplayApi api, string name, bool overwrite)
+    public static int Save(AppData data, string name, bool overwrite)
     {
-        var monitors = ProfileCapture.FromSnapshot(api.Query());
-        store.Update(profiles =>
+        data.RememberLayout();
+        var monitors = ProfileCapture.FromSnapshot(data.Api.Query());
+        data.Profiles.Update(profiles =>
         {
             if (overwrite && profiles.FindByName(name) is { } existing)
             {
@@ -48,9 +49,9 @@ internal static class ProfileCommands
         return 0;
     }
 
-    public static int Delete(ProfileStore store, string name)
+    public static int Delete(AppData data, string name)
     {
-        store.Update(profiles =>
+        data.Profiles.Update(profiles =>
         {
             var profile = profiles.FindByName(name)
                 ?? throw new ProfileException($"No existe ningún perfil llamado «{name}».");

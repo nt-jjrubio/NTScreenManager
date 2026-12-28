@@ -56,6 +56,13 @@ internal static class SyntheticSnapshot
                     OutputTechnology.Hdmi, (uint)i)).ToList());
     }
 
+    /// <summary>Todos los monitores activos muestran el mismo source.</summary>
+    public static DisplaySnapshot Mirror(DisplaySnapshot snapshot)
+    {
+        var source = snapshot.Paths.First(p => p.IsActive).Source;
+        return snapshot with { Paths = snapshot.Paths.Select(p => p.IsActive ? p with { Source = source } : p).ToList() };
+    }
+
     /// <summary>Une los volcados de dos adaptadores.</summary>
     public static DisplaySnapshot Combine(DisplaySnapshot a, DisplaySnapshot b)
     {

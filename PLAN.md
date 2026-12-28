@@ -176,12 +176,14 @@ Copiarlas a `CLAUDE.md` en la fase 0.
 **Estado:** cumplida. 100 tests en verde y, con tres monitores reales, cinco cambios seguidos entre cuatro perfiles sin diferencias, repetidos tras reiniciar el PC con el `adapterId` cambiado. La reversión sin confirmar también funciona.
 
 ### Fase 4: Extender y Solo un monitor
-- [ ] Guardar automáticamente la disposición cuando todos los monitores conectados estén activos, una por combinación de monitores.
-- [ ] `extend`: restaurar esa disposición. Si no existe, usar `SDC_APPLY | SDC_TOPOLOGY_EXTEND`.
-- [ ] `single <monitor>`: activar solo ese en (0,0), con su último modo conocido (disposición guardada o, en su defecto, un perfil). Si no hay ninguno, dejar que Windows elija el modo.
-- [ ] Detectar el estado actual: perfil X, extendido, solo X o personalizado. Si coincide con un perfil, tiene prioridad el nombre del perfil. Comparar la disposición completa, no solo qué monitores están activos.
+- [x] Guardar automáticamente la disposición cuando todos los monitores conectados estén activos, una por combinación de monitores.
+- [x] `extend`: restaurar esa disposición. Si no existe, usar `SDC_APPLY | SDC_TOPOLOGY_EXTEND`.
+- [x] `single <monitor>`: activar solo ese en (0,0), con su último modo conocido (disposición guardada o, en su defecto, un perfil). Si no hay ninguno, dejar que Windows elija el modo.
+- [x] Detectar el estado actual: perfil X, extendido, solo X o personalizado. Si coincide con un perfil, tiene prioridad el nombre del perfil. Comparar la disposición completa, no solo qué monitores están activos.
 
 **Aceptación:** mismo comportamiento que la aplicación original. Si la gráfica no admite todas las pantallas a la vez, "Extender" muestra un error y no cambia nada.
+
+**Estado:** cumplida. 121 tests en verde. Con tres monitores reales: solo cada uno de ellos, extender con la disposición guardada y con la que elige Windows, y solo un monitor con el modo que elige Windows, con vuelta exacta a la configuración inicial. El caso de una gráfica que no admite todas las pantallas a la vez está cubierto solo con tests, porque esta las admite.
 
 ### Fase 5: aplicación de bandeja
 - [ ] Instancia única con `Mutex`. Sin ventana principal al arrancar.
